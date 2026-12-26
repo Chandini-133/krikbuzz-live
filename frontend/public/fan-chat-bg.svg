@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 460">
+  <defs>
+    <!-- Dark teal/navy background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020d18"/>
+      <stop offset="45%" stop-color="#041822"/>
+      <stop offset="100%" stop-color="#020e14"/>
+    </linearGradient>
+    <!-- Crowd section gradient -->
+    <radialGradient id="crowdLight" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#0d2a3a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#020810" stop-opacity="1"/>
+    </radialGradient>
+    <!-- Blue neon streak gradient -->
+    <linearGradient id="blueStreak1" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#00aaff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#00ccff" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#00ffcc" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#00ffcc" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="blueStreak2" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#0066ff" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#00aaff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#00ffcc" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Green neon streak -->
+    <linearGradient id="greenStreak" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#00ff88" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00dd66" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#00ffcc" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Phone light glow -->
+    <radialGradient id="phoneGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Stage light top -->
+    <radialGradient id="stageLight" cx="50%" cy="0%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="iconGlow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- ── BASE BACKGROUND ─────────────────────────────────────────────────── -->
+  <rect width="1024" height="460" fill="url(#bgGrad)"/>
+
+  <!-- ── STAGE / FLOOD LIGHTS ───────────────────────────────────────────── -->
+  <rect width="1024" height="460" fill="url(#stageLight)"/>
+  <!-- Left floodlight beam -->
+  <polygon points="80,0 160,0 400,460 0,460" fill="#001a2e" opacity="0.4"/>
+  <polygon points="100,0 140,0 350,460 60,460" fill="#ffffff" opacity="0.03"/>
+  <!-- Right floodlight beam -->
+  <polygon points="864,0 944,0 1024,460 824,460" fill="#001a2e" opacity="0.4"/>
+  <polygon points="884,0 924,0 980,460 840,460" fill="#ffffff" opacity="0.03"/>
+
+  <!-- ── CROWD SILHOUETTES (layered) ────────────────────────────────────── -->
+  <!-- Back row of crowd heads -->
+  <g fill="#0a1a28" opacity="0.95">
+    <ellipse cx="30" cy="380" rx="18" ry="22"/>
+    <ellipse cx="65" cy="370" rx="20" ry="24"/>
+    <ellipse cx="102" cy="378" rx="17" ry="21"/>
+    <ellipse cx="138" cy="368" rx="19" ry="23"/>
+    <ellipse cx="175" cy="375" rx="18" ry="22"/>
+    <ellipse cx="210" cy="365" rx="20" ry="25"/>
+    <ellipse cx="248" cy="372" rx="17" ry="21"/>
+    <ellipse cx="284" cy="362" rx="21" ry="26"/>
+    <ellipse cx="322" cy="370" rx="18" ry="22"/>
+    <ellipse cx="358" cy="360" rx="20" ry="24"/>
+    <ellipse cx="395" cy="368" rx="17" ry="21"/>
+    <ellipse cx="430" cy="358" rx="19" ry="23"/>
+    <ellipse cx="468" cy="365" rx="18" ry="22"/>
+    <ellipse cx="504" cy="355" rx="20" ry="25"/>
+    <ellipse cx="540" cy="362" rx="17" ry="21"/>
+    <ellipse cx="576" cy="352" rx="22" ry="27"/>
+    <ellipse cx="614" cy="360" rx="18" ry="22"/>
+    <ellipse cx="650" cy="350" rx="20" ry="24"/>
+    <ellipse cx="686" cy="358" rx="17" ry="21"/>
+    <ellipse cx="722" cy="348" rx="19" ry="23"/>
+    <ellipse cx="758" cy="355" rx="18" ry="22"/>
+    <ellipse cx="794" cy="345" rx="20" ry="25"/>
+    <ellipse cx="830" cy="352" rx="17" ry="21"/>
+    <ellipse cx="866" cy="342" rx="22" ry="27"/>
+    <ellipse cx="904" cy="350" rx="18" ry="22"/>
+    <ellipse cx="940" cy="340" rx="20" ry="24"/>
+    <ellipse cx="976" cy="348" rx="17" ry="21"/>
+    <ellipse cx="1010" cy="355" rx="19" ry="24"/>
+  </g>
+
+  <!-- Front crowd figures -->
+  <g fill="#061420" opacity="0.98">
+    <ellipse cx="20" cy="430" rx="22" ry="30"/>
+    <ellipse cx="60" cy="420" rx="24" ry="32"/>
+    <ellipse cx="100" cy="428" rx="21" ry="28"/>
+    <ellipse cx="140" cy="418" rx="23" ry="31"/>
+    <ellipse cx="180" cy="425" rx="22" ry="29"/>
+    <ellipse cx="220" cy="415" rx="25" ry="33"/>
+    <ellipse cx="260" cy="422" rx="21" ry="28"/>
+    <ellipse cx="300" cy="412" rx="24" ry="32"/>
+    <ellipse cx="340" cy="420" rx="22" ry="29"/>
+    <ellipse cx="380" cy="410" rx="23" ry="31"/>
+    <ellipse cx="420" cy="418" rx="21" ry="28"/>
+    <ellipse cx="460" cy="408" rx="24" ry="32"/>
+    <ellipse cx="500" cy="415" rx="22" ry="29"/>
+    <ellipse cx="540" cy="405" rx="25" ry="34"/>
+    <ellipse cx="580" cy="412" rx="21" ry="28"/>
+    <ellipse cx="620" cy="402" rx="26" ry="35"/>
+    <ellipse cx="660" cy="410" rx="22" ry="29"/>
+    <ellipse cx="700" cy="400" rx="23" ry="31"/>
+    <ellipse cx="740" cy="408" rx="21" ry="28"/>
+    <ellipse cx="780" cy="398" rx="24" ry="32"/>
+    <ellipse cx="820" cy="406" rx="22" ry="29"/>
+    <ellipse cx="860" cy="396" rx="25" ry="33"/>
+    <ellipse cx="900" cy="404" rx="21" ry="28"/>
+    <ellipse cx="940" cy="394" rx="26" ry="35"/>
+    <ellipse cx="980" cy="402" rx="22" ry="29"/>
+    <ellipse cx="1015" cy="415" rx="23" ry="31"/>
+  </g>
+
+  <!-- Raised arms -->
+  <g stroke="#0d2030" stroke-width="4" fill="none" opacity="0.7">
+    <line x1="60" y1="420" x2="45" y2="385"/>
+    <line x1="60" y1="420" x2="75" y2="382"/>
+    <line x1="140" y1="418" x2="128" y2="380"/>
+    <line x1="220" y1="415" x2="206" y2="377"/>
+    <line x1="220" y1="415" x2="234" y2="374"/>
+    <line x1="300" y1="412" x2="286" y2="373"/>
+    <line x1="380" y1="410" x2="366" y2="371"/>
+    <line x1="380" y1="410" x2="394" y2="368"/>
+    <line x1="460" y1="408" x2="446" y2="369"/>
+    <line x1="540" y1="405" x2="526" y2="366"/>
+    <line x1="540" y1="405" x2="554" y2="362"/>
+    <line x1="620" y1="402" x2="606" y2="363"/>
+    <line x1="700" y1="400" x2="686" y2="361"/>
+    <line x1="700" y1="400" x2="714" y2="358"/>
+    <line x1="780" y1="398" x2="766" y2="359"/>
+    <line x1="860" y1="396" x2="846" y2="357"/>
+    <line x1="860" y1="396" x2="874" y2="354"/>
+    <line x1="940" y1="394" x2="926" y2="355"/>
+  </g>
+
+  <!-- ── PHONE LIGHTS (white dots in crowd) ────────────────────────────── -->
+  <g filter="url(#softGlow)">
+    <circle cx="55" cy="310" r="3" fill="#ffffff" opacity="0.9"/>
+    <circle cx="90" cy="295" r="2" fill="#ffffff" opacity="0.8"/>
+    <circle cx="130" cy="308" r="3" fill="#ffffff" opacity="0.85"/>
+    <circle cx="168" cy="292" r="2" fill="#ffffff" opacity="0.7"/>
+    <circle cx="205" cy="305" r="3" fill="#ffffff" opacity="0.9"/>
+    <circle cx="244" cy="288" r="2" fill="#ffffff" opacity="0.8"/>
+    <circle cx="282" cy="300" r="3" fill="#ffffff" opacity="0.85"/>
+    <circle cx="320" cy="285" r="2" fill="#ffffff" opacity="0.75"/>
+    <circle cx="358" cy="298" r="3" fill="#ffffff" opacity="0.9"/>
+    <circle cx="396" cy="282" r="2" fill="#ffffff" opacity="0.8"/>
+    <circle cx="435" cy="295" r="3" fill="#ffffff" opacity="0.85"/>
+    <circle cx="472" cy="278" r="2" fill="#ffffff" opacity="0.7"/>
+    <circle cx="510" cy="292" r="3" fill="#ffffff" opacity="0.9"/>
+    <circle cx="548" cy="275" r="2" fill="#ffffff" opacity="0.8"/>
+    <circle cx="586" cy="288" r="3" fill="#ffffff" opacity="0.85"/>
+    <circle cx="624" cy="272" r="2" fill="#ffffff" opacity="0.75"/>
+    <circle cx="662" cy="285" r="3" fill="#ffffff" opacity="0.9"/>
+    <circle cx="700" cy="268" r="2" fill="#ffffff" opacity="0.8"/>
+    <circle cx="738" cy="282" r="3" fill="#ffffff" opacity="0.85"/>
+    <circle cx="776" cy="265" r="2" fill="#ffffff" opacity="0.7"/>
+    <circle cx="814" cy="278" r="3" fill="#ffffff" opacity="0.9"/>
+    <circle cx="852" cy="262" r="2" fill="#ffffff" opacity="0.8"/>
+    <circle cx="890" cy="275" r="3" fill="#ffffff" opacity="0.85"/>
+    <circle cx="928" cy="258" r="2" fill="#ffffff" opacity="0.75"/>
+    <circle cx="966" cy="272" r="3" fill="#ffffff" opacity="0.9"/>
+    <circle cx="75" cy="340" r="2" fill="#ffffff" opacity="0.6"/>
+    <circle cx="155" cy="332" r="2" fill="#ffffff" opacity="0.65"/>
+    <circle cx="235" cy="326" r="2" fill="#ffffff" opacity="0.6"/>
+    <circle cx="315" cy="320" r="2" fill="#ffffff" opacity="0.65"/>
+    <circle cx="395" cy="314" r="2" fill="#ffffff" opacity="0.6"/>
+    <circle cx="475" cy="308" r="2" fill="#ffffff" opacity="0.65"/>
+    <circle cx="555" cy="302" r="2" fill="#ffffff" opacity="0.6"/>
+    <circle cx="635" cy="296" r="2" fill="#ffffff" opacity="0.65"/>
+    <circle cx="715" cy="290" r="2" fill="#ffffff" opacity="0.6"/>
+    <circle cx="795" cy="285" r="2" fill="#ffffff" opacity="0.65"/>
+    <circle cx="875" cy="278" r="2" fill="#ffffff" opacity="0.6"/>
+    <circle cx="955" cy="272" r="2" fill="#ffffff" opacity="0.65"/>
+  </g>
+
+  <!-- ── NEON STREAK 1 — main blue/cyan arc ─────────────────────────────── -->
+  <path d="M -20,420 Q 200,180 500,220 Q 750,260 1050,80"
+        stroke="url(#blueStreak1)" stroke-width="3" fill="none" filter="url(#neonGlow)"/>
+  <!-- Glow copy thicker -->
+  <path d="M -20,420 Q 200,180 500,220 Q 750,260 1050,80"
+        stroke="#00ccff" stroke-width="1.5" fill="none" opacity="0.5" filter="url(#neonGlow)"/>
+
+  <!-- ── NEON STREAK 2 — secondary thinner arc ──────────────────────────── -->
+  <path d="M -20,440 Q 180,210 480,250 Q 730,290 1050,110"
+        stroke="url(#blueStreak2)" stroke-width="2" fill="none" filter="url(#neonGlow)"/>
+
+  <!-- ── GREEN ACCENT STREAK ────────────────────────────────────────────── -->
+  <path d="M 900,460 Q 820,350 700,300 Q 560,245 400,280 Q 220,320 50,420"
+        stroke="url(#greenStreak)" stroke-width="2" fill="none" filter="url(#neonGlow)"/>
+
+  <!-- ── FLOATING CHAT / SOCIAL ICONS ──────────────────────────────────── -->
+
+  <!-- Chat bubble 1 — left mid -->
+  <g transform="translate(165,195)" filter="url(#iconGlow)" opacity="0.85">
+    <rect x="0" y="0" width="38" height="28" rx="7" fill="none" stroke="#00ccff" stroke-width="2"/>
+    <line x1="8" y1="10" x2="30" y2="10" stroke="#00ccff" stroke-width="1.5"/>
+    <line x1="8" y1="18" x2="24" y2="18" stroke="#00ccff" stroke-width="1.5"/>
+    <polygon points="6,28 14,28 6,38" fill="#00ccff"/>
+  </g>
+
+  <!-- Chat bubble 2 — upper right -->
+  <g transform="translate(680,120)" filter="url(#iconGlow)" opacity="0.9">
+    <rect x="0" y="0" width="42" height="30" rx="8" fill="none" stroke="#00ccff" stroke-width="2.5"/>
+    <line x1="9" y1="11" x2="33" y2="11" stroke="#00ccff" stroke-width="2"/>
+    <line x1="9" y1="19" x2="27" y2="19" stroke="#00ccff" stroke-width="2"/>
+    <polygon points="8,30 18,30 8,42" fill="#00ccff"/>
+  </g>
+
+  <!-- Dots chat bubble — right mid -->
+  <g transform="translate(760,195)" filter="url(#iconGlow)" opacity="0.8">
+    <rect x="0" y="0" width="40" height="28" rx="7" fill="none" stroke="#00ddff" stroke-width="2"/>
+    <circle cx="10" cy="14" r="2.5" fill="#00ddff"/>
+    <circle cx="20" cy="14" r="2.5" fill="#00ddff"/>
+    <circle cx="30" cy="14" r="2.5" fill="#00ddff"/>
+    <polygon points="30,28 38,28 38,38" fill="#00ddff"/>
+  </g>
+
+  <!-- Small dots bubble — left upper -->
+  <g transform="translate(230,145)" filter="url(#iconGlow)" opacity="0.75">
+    <rect x="0" y="0" width="34" height="24" rx="6" fill="none" stroke="#44ccff" stroke-width="1.5"/>
+    <circle cx="8" cy="12" r="2" fill="#44ccff"/>
+    <circle cx="17" cy="12" r="2" fill="#44ccff"/>
+    <circle cx="26" cy="12" r="2" fill="#44ccff"/>
+    <polygon points="4,24 12,24 4,33" fill="#44ccff"/>
+  </g>
+
+  <!-- Heart icon — upper centre-right -->
+  <g transform="translate(610,80)" filter="url(#iconGlow)" opacity="0.8">
+    <path d="M18,8 C18,5 15,3 12,5 C9,3 6,5 6,8 C6,12 12,18 12,18 C12,18 18,12 18,8 Z"
+          fill="none" stroke="#00ccff" stroke-width="2"/>
+  </g>
+
+  <!-- Heart icon — left side small -->
+  <g transform="translate(110,230)" filter="url(#iconGlow)" opacity="0.7">
+    <path d="M14,6 C14,4 12,2 10,4 C8,2 6,4 6,6 C6,9 10,14 10,14 C10,14 14,9 14,6 Z"
+          fill="none" stroke="#44aaff" stroke-width="1.5"/>
+  </g>
+
+  <!-- Flame icon — upper right area -->
+  <g transform="translate(820,75)" filter="url(#iconGlow)" opacity="0.85">
+    <path d="M12,2 C12,2 16,8 14,13 C14,13 18,10 16,16 C16,16 13,22 8,20 C3,18 4,12 8,10 C8,10 6,14 10,14 C10,14 8,8 12,2 Z"
+          fill="none" stroke="#00ffaa" stroke-width="1.8"/>
+  </g>
+
+  <!-- Flame icon — left lower -->
+  <g transform="translate(58,255)" filter="url(#iconGlow)" opacity="0.7">
+    <path d="M10,2 C10,2 13,6 12,10 C12,10 15,8 13,13 C13,13 11,17 7,16 C3,15 4,10 7,8 C7,8 5,11 8,11 C8,11 6,6 10,2 Z"
+          fill="none" stroke="#00ffbb" stroke-width="1.5"/>
+  </g>
+
+  <!-- Sparkle/star — bottom right -->
+  <g transform="translate(940,340)" filter="url(#iconGlow)" opacity="0.8">
+    <line x1="10" y1="0" x2="10" y2="20" stroke="#ffffff" stroke-width="1.5"/>
+    <line x1="0" y1="10" x2="20" y2="10" stroke="#ffffff" stroke-width="1.5"/>
+    <line x1="3" y1="3" x2="17" y2="17" stroke="#ffffff" stroke-width="1"/>
+    <line x1="17" y1="3" x2="3" y2="17" stroke="#ffffff" stroke-width="1"/>
+  </g>
+
+  <!-- Sound wave bars bottom right -->
+  <g transform="translate(870,390)" fill="#00ccff" opacity="0.5">
+    <rect x="0"  y="20" width="6" height="10" rx="2"/>
+    <rect x="10" y="12" width="6" height="18" rx="2"/>
+    <rect x="20" y="6"  width="6" height="24" rx="2"/>
+    <rect x="30" y="10" width="6" height="20" rx="2"/>
+    <rect x="40" y="16" width="6" height="14" rx="2"/>
+    <rect x="50" y="22" width="6" height="8"  rx="2"/>
+  </g>
+
+  <!-- Sound wave bars bottom left -->
+  <g transform="translate(80,395)" fill="#44aaff" opacity="0.4">
+    <rect x="0"  y="15" width="5" height="8"  rx="2"/>
+    <rect x="8"  y="8"  width="5" height="15" rx="2"/>
+    <rect x="16" y="3"  width="5" height="20" rx="2"/>
+    <rect x="24" y="7"  width="5" height="16" rx="2"/>
+    <rect x="32" y="12" width="5" height="11" rx="2"/>
+  </g>
+
+  <!-- ── TOP DARK FADE (navbar clearance) ──────────────────────────────── -->
+  <linearGradient id="topFade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%"  stop-color="#000000" stop-opacity="0.5"/>
+    <stop offset="30%" stop-color="#000000" stop-opacity="0"/>
+  </linearGradient>
+  <rect x="0" y="0" width="1024" height="150" fill="url(#topFade)"/>
+
+  <!-- ── BOTTOM DARK FADE (input box readability) ───────────────────────── -->
+  <linearGradient id="botFade2" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%"   stop-color="#000000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000000" stop-opacity="0.75"/>
+  </linearGradient>
+  <rect x="0" y="300" width="1024" height="160" fill="url(#botFade2)"/>
+</svg>

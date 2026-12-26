@@ -1,0 +1,11 @@
+{
+  "name": "krikbuzz-live",
+  "version": "1.0.0",
+  "description": "Krikbuzz Live - Real-time Cricket Match Centre with AI",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && npm start"
+  }
+}

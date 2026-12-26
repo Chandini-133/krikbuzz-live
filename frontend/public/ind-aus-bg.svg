@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500">
+  <defs>
+    <!-- Left blue gradient (India side) -->
+    <linearGradient id="leftBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051a4a"/>
+      <stop offset="60%" stop-color="#0a2a6e"/>
+      <stop offset="100%" stop-color="#0d3380"/>
+    </linearGradient>
+    <!-- Right green gradient (Australia side) -->
+    <linearGradient id="rightBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a3a0a"/>
+      <stop offset="60%" stop-color="#0d4a10"/>
+      <stop offset="100%" stop-color="#0a3808"/>
+    </linearGradient>
+    <!-- Centre stadium fade -->
+    <radialGradient id="centreFade" cx="50%" cy="60%" r="45%">
+      <stop offset="0%" stop-color="#1a2a1a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <!-- India shield gradient -->
+    <linearGradient id="indShield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a3a8a"/>
+      <stop offset="50%" stop-color="#1e45a0"/>
+      <stop offset="100%" stop-color="#0d2560"/>
+    </linearGradient>
+    <!-- Australia shield gradient -->
+    <linearGradient id="ausShield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a5c1a"/>
+      <stop offset="50%" stop-color="#1e6b1e"/>
+      <stop offset="100%" stop-color="#0d3d0d"/>
+    </linearGradient>
+    <!-- Gold gradient for shield borders -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd700"/>
+      <stop offset="40%" stop-color="#ffec6e"/>
+      <stop offset="100%" stop-color="#c8960a"/>
+    </linearGradient>
+    <!-- India glow -->
+    <radialGradient id="indGlow" cx="30%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#3366ff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#3366ff" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Aus glow -->
+    <radialGradient id="ausGlow" cx="70%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#22cc44" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#22cc44" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Field green -->
+    <radialGradient id="fieldGreen" cx="50%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#2d7a1f"/>
+      <stop offset="60%" stop-color="#1a5c10"/>
+      <stop offset="100%" stop-color="#0a2a06"/>
+    </radialGradient>
+    <!-- Golden streak for India -->
+    <linearGradient id="indStreak" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#ff6600" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff8800" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ffcc00" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Golden streak for Aus -->
+    <linearGradient id="ausStreak" x1="100%" y1="50%" x2="0%" y2="50%">
+      <stop offset="0%" stop-color="#aaff00" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#88dd00" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffdd00" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="goldGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shieldShadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="12" flood-color="#000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- ── BACKGROUNDS ────────────────────────────────────────────────────── -->
+  <!-- Left half: India blue -->
+  <rect x="0" y="0" width="600" height="500" fill="url(#leftBg)"/>
+  <!-- Right half: Australia green -->
+  <rect x="600" y="0" width="600" height="500" fill="url(#rightBg)"/>
+
+  <!-- ── HEXAGON PATTERNS (subtle) ────────────────────────────────────────── -->
+  <g opacity="0.08" stroke="#6688ff" stroke-width="1" fill="none">
+    <polygon points="80,60 110,43 140,60 140,94 110,111 80,94"/>
+    <polygon points="140,60 170,43 200,60 200,94 170,111 140,94"/>
+    <polygon points="30,110 60,93 90,110 90,144 60,161 30,144"/>
+    <polygon points="50,180 80,163 110,180 110,214 80,231 50,214"/>
+    <polygon points="0,240 30,223 60,240 60,274 30,291 0,274"/>
+    <polygon points="100,260 130,243 160,260 160,294 130,311 100,294"/>
+  </g>
+  <g opacity="0.08" stroke="#44cc44" stroke-width="1" fill="none">
+    <polygon points="1120,60 1090,43 1060,60 1060,94 1090,111 1120,94"/>
+    <polygon points="1060,60 1030,43 1000,60 1000,94 1030,111 1060,94"/>
+    <polygon points="1170,110 1140,93 1110,110 1110,144 1140,161 1170,144"/>
+    <polygon points="1150,180 1120,163 1090,180 1090,214 1120,231 1150,214"/>
+    <polygon points="1200,240 1170,223 1140,240 1140,274 1170,291 1200,274"/>
+    <polygon points="1100,260 1070,243 1040,260 1040,294 1070,311 1100,294"/>
+  </g>
+
+  <!-- ── GLOWS ─────────────────────────────────────────────────────────── -->
+  <rect x="0" y="0" width="1200" height="500" fill="url(#indGlow)"/>
+  <rect x="0" y="0" width="1200" height="500" fill="url(#ausGlow)"/>
+
+  <!-- ── CRICKET PITCH (centre) ─────────────────────────────────────────── -->
+  <ellipse cx="600" cy="460" rx="400" ry="130" fill="url(#fieldGreen)" opacity="0.7"/>
+  <rect x="585" y="340" width="30" height="120" rx="4" fill="#b8a850" opacity="0.5"/>
+  <!-- Centre fade overlay -->
+  <rect x="0" y="0" width="1200" height="500" fill="url(#centreFade)"/>
+
+  <!-- ── FLOODLIGHTS ────────────────────────────────────────────────────── -->
+  <rect x="478" y="20" width="6" height="200" fill="#445566" opacity="0.7"/>
+  <rect x="716" y="20" width="6" height="200" fill="#445566" opacity="0.7"/>
+  <rect x="460" y="15" width="42" height="14" rx="3" fill="#ffffff" opacity="0.85"/>
+  <rect x="698" y="15" width="42" height="14" rx="3" fill="#ffffff" opacity="0.85"/>
+  <!-- Light beams -->
+  <line x1="481" y1="29" x2="560" y2="380" stroke="#ffffff" stroke-width="1" opacity="0.07"/>
+  <line x1="719" y1="29" x2="640" y2="380" stroke="#ffffff" stroke-width="1" opacity="0.07"/>
+
+  <!-- ── STANDS / CROWD ─────────────────────────────────────────────────── -->
+  <g opacity="0.4">
+    <!-- Left crowd -->
+    <circle cx="400" cy="300" r="3" fill="#2244aa"/>
+    <circle cx="420" cy="290" r="2" fill="#3355bb"/>
+    <circle cx="440" cy="305" r="3" fill="#2244aa"/>
+    <circle cx="460" cy="295" r="2" fill="#3355bb"/>
+    <circle cx="480" cy="308" r="3" fill="#2244aa"/>
+    <circle cx="380" cy="315" r="2" fill="#3355bb"/>
+    <circle cx="360" cy="308" r="3" fill="#2244aa"/>
+    <circle cx="340" cy="300" r="2" fill="#2244aa"/>
+    <!-- Right crowd -->
+    <circle cx="800" cy="300" r="3" fill="#226622"/>
+    <circle cx="780" cy="290" r="2" fill="#337733"/>
+    <circle cx="760" cy="305" r="3" fill="#226622"/>
+    <circle cx="740" cy="295" r="2" fill="#337733"/>
+    <circle cx="720" cy="308" r="3" fill="#226622"/>
+    <circle cx="820" cy="315" r="2" fill="#337733"/>
+    <circle cx="840" cy="308" r="3" fill="#226622"/>
+    <circle cx="860" cy="300" r="2" fill="#226622"/>
+  </g>
+
+  <!-- ── ENERGY STREAKS ─────────────────────────────────────────────────── -->
+  <!-- India orange/gold streak (diagonal from shield) -->
+  <ellipse cx="380" cy="250" rx="220" ry="22" fill="url(#indStreak)" opacity="0.7" transform="rotate(-15,380,250)"/>
+  <ellipse cx="380" cy="280" rx="180" ry="14" fill="url(#indStreak)" opacity="0.4" transform="rotate(-8,380,280)"/>
+  <!-- Aus green/gold streak -->
+  <ellipse cx="820" cy="250" rx="220" ry="22" fill="url(#ausStreak)" opacity="0.7" transform="rotate(15,820,250)"/>
+  <ellipse cx="820" cy="280" rx="180" ry="14" fill="url(#ausStreak)" opacity="0.4" transform="rotate(8,820,280)"/>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       INDIA SHIELD (left)
+  ══════════════════════════════════════════════════════════════════════════ -->
+  <g transform="translate(220,80)" filter="url(#shieldShadow)">
+    <!-- Shield shape -->
+    <path d="M110,0 L220,40 L220,180 Q220,290 110,340 Q0,290 0,180 L0,40 Z"
+          fill="url(#indShield)" stroke="url(#goldGrad)" stroke-width="6"/>
+    <!-- Inner shield border -->
+    <path d="M110,18 L202,52 L202,180 Q202,272 110,318 Q18,272 18,180 L18,52 Z"
+          fill="none" stroke="#ffd700" stroke-width="2" opacity="0.4"/>
+
+    <!-- Ashoka Chakra circle (BCCI wheel) -->
+    <circle cx="110" cy="155" r="68" fill="none" stroke="#ffd700" stroke-width="4" filter="url(#goldGlow)"/>
+    <circle cx="110" cy="155" r="52" fill="#c8960a" opacity="0.2"/>
+    <!-- 24 spokes of Ashoka Chakra -->
+    <g stroke="#ffd700" stroke-width="1.5" opacity="0.9">
+      <line x1="110" y1="90" x2="110" y2="220"/>
+      <line x1="110" y1="90" x2="110" y2="220" transform="rotate(15,110,155)"/>
+      <line x1="110" y1="90" x2="110" y2="220" transform="rotate(30,110,155)"/>
+      <line x1="110" y1="90" x2="110" y2="220" transform="rotate(45,110,155)"/>
+      <line x1="110" y1="90" x2="110" y2="220" transform="rotate(60,110,155)"/>
+      <line x1="110" y1="90" x2="110" y2="220" transform="rotate(75,110,155)"/>
+      <line x1="110" y1="90" x2="110" y2="220" transform="rotate(90,110,155)"/>
+      <line x1="110" y1="90" x2="110" y2="220" transform="rotate(105,110,155)"/>
+      <line x1="110" y1="90" x2="110" y2="220" transform="rotate(120,110,155)"/>
+      <line x1="110" y1="90" x2="110" y2="220" transform="rotate(135,110,155)"/>
+      <line x1="110" y1="90" x2="110" y2="220" transform="rotate(150,110,155)"/>
+      <line x1="110" y1="90" x2="110" y2="220" transform="rotate(165,110,155)"/>
+    </g>
+    <circle cx="110" cy="155" r="12" fill="#ffd700" filter="url(#goldGlow)"/>
+
+    <!-- IND text -->
+    <text x="110" y="68" text-anchor="middle" font-family="Arial Black, sans-serif"
+          font-size="32" font-weight="900" fill="#ffd700" filter="url(#goldGlow)">IND</text>
+
+    <!-- 3 stars below chakra -->
+    <text x="110" y="250" text-anchor="middle" font-size="20" fill="#ffd700" opacity="0.9">★ ★ ★</text>
+
+    <!-- India flag colours as thin stripes at bottom of shield -->
+    <clipPath id="shieldClip">
+      <path d="M110,0 L220,40 L220,180 Q220,290 110,340 Q0,290 0,180 L0,40 Z"/>
+    </clipPath>
+    <rect x="0" y="290" width="220" height="17" fill="#ff9933" clip-path="url(#shieldClip)" opacity="0.5"/>
+    <rect x="0" y="307" width="220" height="17" fill="#ffffff" clip-path="url(#shieldClip)" opacity="0.3"/>
+    <rect x="0" y="324" width="220" height="17" fill="#138808" clip-path="url(#shieldClip)" opacity="0.5"/>
+  </g>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       AUSTRALIA SHIELD (right)
+  ══════════════════════════════════════════════════════════════════════════ -->
+  <g transform="translate(760,80)" filter="url(#shieldShadow)">
+    <!-- Shield shape -->
+    <path d="M110,0 L220,40 L220,180 Q220,290 110,340 Q0,290 0,180 L0,40 Z"
+          fill="url(#ausShield)" stroke="url(#goldGrad)" stroke-width="6"/>
+    <!-- Inner border -->
+    <path d="M110,18 L202,52 L202,180 Q202,272 110,318 Q18,272 18,180 L18,52 Z"
+          fill="none" stroke="#ffd700" stroke-width="2" opacity="0.4"/>
+
+    <!-- Southern Cross stars (5 stars) -->
+    <g fill="#ffd700" filter="url(#goldGlow)" opacity="0.95">
+      <!-- Large star top-centre -->
+      <polygon points="110,90 116,108 134,108 120,119 125,137 110,126 95,137 100,119 86,108 104,108"
+               transform="scale(1.1) translate(-10,-8)"/>
+      <!-- Star top-right -->
+      <polygon points="168,105 172,117 184,117 174,124 178,136 168,129 158,136 162,124 152,117 164,117"
+               transform="scale(0.75) translate(60,-15)"/>
+      <!-- Star right -->
+      <polygon points="168,105 172,117 184,117 174,124 178,136 168,129 158,136 162,124 152,117 164,117"
+               transform="scale(0.75) translate(60,30)"/>
+      <!-- Star bottom-right -->
+      <polygon points="168,105 172,117 184,117 174,124 178,136 168,129 158,136 162,124 152,117 164,117"
+               transform="scale(0.75) translate(30,70)"/>
+      <!-- Star bottom-left -->
+      <polygon points="168,105 172,117 184,117 174,124 178,136 168,129 158,136 162,124 152,117 164,117"
+               transform="scale(0.75) translate(-10,60)"/>
+    </g>
+
+    <!-- Kangaroo silhouette (simple) -->
+    <g transform="translate(55,185)" fill="#ffd700" opacity="0.85">
+      <!-- Body -->
+      <ellipse cx="55" cy="55" rx="32" ry="22" fill="#2a6a2a"/>
+      <ellipse cx="55" cy="55" rx="30" ry="20" fill="#ffd700" opacity="0.15"/>
+      <!-- Rough kangaroo shape -->
+      <path d="M30,70 Q28,50 38,42 Q50,32 62,40 Q72,46 70,60 Q72,72 60,80 Q48,86 36,80 Z"
+            fill="#1a5a1a"/>
+      <path d="M62,40 Q75,30 80,38 Q82,50 72,52 Z" fill="#1a5a1a"/>
+      <!-- tail -->
+      <path d="M30,78 Q18,88 15,100 Q14,108 20,106" fill="none" stroke="#ffd700" stroke-width="3" opacity="0.6"/>
+      <!-- legs -->
+      <line x1="44" y1="78" x2="40" y2="98" stroke="#ffd700" stroke-width="3" opacity="0.6"/>
+      <line x1="56" y1="80" x2="58" y2="100" stroke="#ffd700" stroke-width="3" opacity="0.6"/>
+    </g>
+
+    <!-- Green oval field behind kangaroo -->
+    <ellipse cx="110" cy="230" rx="70" ry="45" fill="#1a5a1a" opacity="0.5"/>
+
+    <!-- Sunburst rays (Australia badge element) -->
+    <g stroke="#ffd700" stroke-width="1" opacity="0.3">
+      <line x1="110" y1="155" x2="110" y2="85" transform="rotate(0,110,155)"/>
+      <line x1="110" y1="155" x2="110" y2="85" transform="rotate(30,110,155)"/>
+      <line x1="110" y1="155" x2="110" y2="85" transform="rotate(60,110,155)"/>
+      <line x1="110" y1="155" x2="110" y2="85" transform="rotate(90,110,155)"/>
+      <line x1="110" y1="155" x2="110" y2="85" transform="rotate(120,110,155)"/>
+      <line x1="110" y1="155" x2="110" y2="85" transform="rotate(150,110,155)"/>
+      <line x1="110" y1="155" x2="110" y2="85" transform="rotate(180,110,155)"/>
+      <line x1="110" y1="155" x2="110" y2="85" transform="rotate(210,110,155)"/>
+      <line x1="110" y1="155" x2="110" y2="85" transform="rotate(240,110,155)"/>
+      <line x1="110" y1="155" x2="110" y2="85" transform="rotate(270,110,155)"/>
+      <line x1="110" y1="155" x2="110" y2="85" transform="rotate(300,110,155)"/>
+      <line x1="110" y1="155" x2="110" y2="85" transform="rotate(330,110,155)"/>
+    </g>
+  </g>
+
+  <!-- ── VS text ─────────────────────────────────────────────────────────── -->
+  <circle cx="600" cy="220" r="38" fill="rgba(0,0,0,0.6)" stroke="#ffd700" stroke-width="2.5"/>
+  <circle cx="600" cy="220" r="34" fill="none" stroke="rgba(255,215,0,0.3)" stroke-width="1"/>
+  <text x="600" y="232" text-anchor="middle" font-family="Arial Black, sans-serif"
+        font-size="30" font-weight="900" fill="#ffd700" filter="url(#goldGlow)">VS</text>
+
+  <!-- ── Bottom dark fade to let scoreboard text sit on top ──────────────── -->
+  <linearGradient id="botFade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000000" stop-opacity="0.65"/>
+  </linearGradient>
+  <rect x="0" y="300" width="1200" height="200" fill="url(#botFade)"/>
+</svg>
