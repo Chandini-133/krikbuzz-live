@@ -7,12 +7,10 @@ export function useWebSocket(matchId, token, onBall, onChat, onInningsSummary) {
   const reconnectTimer = useRef(null);
 
   const connect = useCallback(() => {
-    const protocol = window.location.protocol === 'https:' ? 'wss' : 'ws';
-    const host = window.location.hostname;
-    const port = import.meta.env.DEV ? '4000' : window.location.port;
-    const portStr = port ? `:${port}` : '';
-    const tokenParam = token ? `&token=${token}` : '';
-    const url = `${protocol}://${host}${portStr}/ws?matchId=${matchId}&since=${lastSeqRef.current}${tokenParam}`;
+    const apiUrl = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? 'http://localhost:4000' : window.location.origin);
+    const wsUrl = apiUrl.replace(/^https:/, 'wss:').replace(/^http:/, 'ws:');
+    const tokenParam = token ? `&token=${encodeURIComponent(token)}` : '';
+    const url = `${wsUrl}/ws?matchId=${encodeURIComponent(matchId)}&since=${lastSeqRef.current}${tokenParam}`;
 
     const ws = new WebSocket(url);
     wsRef.current = ws;
