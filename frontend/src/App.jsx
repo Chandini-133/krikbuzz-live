@@ -13,7 +13,7 @@ import AuthModal from './components/AuthModal';
 import MomentumChart from './components/MomentumChart';
 import InningsHighlights from './components/InningsHighlights';
 
-const API = 'http://localhost:4000';
+const API = import.meta.env.VITE_API_URL || 'http://localhost:4000';
 const MATCH_ID = 'demo-match-001';
 
 const BALL_STYLES = {
